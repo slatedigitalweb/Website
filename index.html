@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marlow's Chill & Grill</title>
+<meta name="claude:search" content="Website for a neighborhood sports bar and grill. Bold slab-serif headings in a dark, warm, film-photo look with candid photos of people playing pool, cheering at the game and eating burgers, draggable photobooth strips, a simple menu, party bookings, and hours with directions. Like a saloon or dive bar homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:ital,wght@0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a home-team sports bar talking like a regular; short, punchy, game and pool lingo
+   IDEA: the bar's photobooth wall; strips of candid film shots you can pick up and move
+   PICTURE: full-bleed film photos of people at the pool table, the bar, the game
+   COLOUR and TYPE: espresso wood, cream paper, mustard lamp light, cherry, logo blue; Alfa Slab One caps (like the pint-glass logo) + Barlow Condensed + Work Sans
+   LAYOUT: full-bleed photo bands alternating with paper and wood bands, text-style links, no boxes */
+:root{color-scheme:dark;--wood:#1b0e09;--wood2:#2a160e;--paper:#f0e6d2;--ink:#21140e;--mus:#d8a024;--cherry:#b5322b;--h:"Alfa Slab One",Rockwell,Georgia,serif;--c:"Barlow Condensed","Arial Narrow",sans-serif;--b:"Work Sans",system-ui,sans-serif;--blue:#1f3d8f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--wood);color:var(--paper);font:17px/1.6 var(--b);overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.13;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:.98;margin:0;text-wrap:balance;letter-spacing:.005em;text-transform:uppercase}
+h2{font-size:clamp(38px,5.6vw,76px)}
+p{margin:0}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.tl{color:inherit;text-decoration:none;font:700 18px var(--c);text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--mus);padding-bottom:2px;transition:color .2s}
+.tl:hover{color:var(--mus)}
+a:focus-visible{outline:3px solid var(--mus);outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(3vw,16px);transition:background .3s}
+.nav.solid{background:rgba(27,14,9,.94)}
+.seal{display:flex;align-items:center;gap:12px;color:var(--paper);text-decoration:none;font:400 22px var(--h);text-transform:uppercase}
+.seal svg{width:52px;height:52px;flex:none}
+.navl{display:flex;gap:26px;align-items:center;font:600 17px var(--c);text-transform:uppercase;letter-spacing:.05em}
+.navl a{color:var(--paper);text-decoration:none}
+.navl a sup{color:var(--mus);font-size:11px;margin-right:4px}
+.navl a:hover{color:var(--mus)}
+.navl .dir{border:1.5px solid var(--paper);border-radius:999px;padding:9px 18px;min-height:44px;display:inline-flex;align-items:center}
+.navl .dir:hover{background:var(--paper);color:var(--wood)}
+@media (max-width:820px){.navl a:not(.dir){display:none}.seal span{display:none}}
+</style>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="seal" href="#top" aria-label="Marlow's, back to top">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+      <circle cx="60" cy="60" r="57" fill="#1b0e09" stroke="#f0e6d2" stroke-width="2"/>
+      <text font-family="Work Sans,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.6" fill="#f0e6d2"><textPath href="#circ">MARLOW'S · CHILL &amp; GRILL · SPORTS ·</textPath></text>
+      <circle cx="60" cy="60" r="26" fill="#111"/><circle cx="60" cy="60" r="12" fill="#f0e6d2"/>
+      <text x="60" y="65.5" text-anchor="middle" font-family="Alfa Slab One,serif" font-size="15" fill="#111">8</text>
+    </svg>
+    <span>marlow's</span>
+  </a>
+  <div class="navl">
+    <a href="#menu"><sup>1</sup>the menu</a><a href="#photos"><sup>2</sup>highlights</a><a href="#parties"><sup>3</sup>book a party</a><a href="#visit"><sup>4</sup>find us</a>
+    <a class="dir" href="https://www.google.com/maps/search/?api=1&query=Marlow%27s+Chill+%26+Grill+Sports+23307+Telegraph+Rd+Flat+Rock+MI+48134">directions</a>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.hero video.on{opacity:1}
+.hero img{object-position:50% 45%}
+.hero img,.hero video{position:absolute;inset:0;transform:scale(calc(1.06 + var(--hp,0)*.08));transform-origin:50% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(27,14,9,.55),rgba(27,14,9,0) 30%,rgba(27,14,9,.25) 55%,rgba(27,14,9,.95))}
+.hcopy{position:relative;z-index:2;padding:0 max(3vw,16px) clamp(40px,7vh,80px);display:grid;gap:20px;max-width:1100px}
+.hcopy h1{font-size:clamp(50px,8.6vw,128px);line-height:.92;text-shadow:0 4px 24px rgba(0,0,0,.4)}
+.hcopy h1 em{font-style:normal;color:var(--mus)}
+.hcopy p{font-size:clamp(17px,1.6vw,20px);max-width:520px}
+.hlinks{display:flex;gap:28px;flex-wrap:wrap}
+</style>
+<main id="top">
+<section class="hero" id="hero" aria-labelledby="ht">
+  <img src="img/v-break.jpg" alt="Breaking the rack on a Marlow's pool table">
+  <video id="hv" muted loop playsinline preload="metadata" poster="img/v-break.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
+  <div class="hcopy">
+    <h1 id="ht">rack 'em up.<br><em>game's on.</em></h1>
+    <p>Cold beer, hot grill, pool tables and every game on the big screens. Downriver's home-team bar on Telegraph Rd. Last call 2 AM on Fridays.</p>
+    <div class="hlinks"><a class="tl" href="#menu">see the menu</a><a class="tl" href="tel:+17343620988">call the bar: (734) 362-0988</a></div>
+  </div>
+</section>
+
+<style>
+.intro{background:var(--paper);color:var(--ink);padding:clamp(64px,9vw,130px) 0}
+.igrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.icopy{display:grid;gap:22px}
+.icopy h2 em{font-style:normal;color:var(--cherry)}
+.icopy p{font-size:19px;max-width:480px}
+.pair{position:relative;height:clamp(420px,46vw,620px)}
+.pair figure{position:absolute;margin:0;overflow:hidden;box-shadow:0 22px 40px rgba(33,20,14,.28)}
+.pair .a{left:0;top:0;width:62%;height:82%;transform:rotate(-2deg)}
+.pair .b{right:0;bottom:0;width:50%;height:62%;transform:rotate(3deg);border:10px solid #fff}
+@media (max-width:820px){.igrid{grid-template-columns:1fr}}
+</style>
+<section class="intro" aria-labelledby="it">
+  <div class="wrap igrid">
+    <div class="icopy">
+      <h2 id="it">your home field. <em>pull up a stool.</em></h2>
+      <p>Marlow's has been suiting up for over twenty years. Regulars know the bartenders by name, the burgers by heart, and which pool table runs a little left.</p>
+      <p>Grab a cue between quarters. Winner stays, loser racks, and somebody buys the next round.</p>
+    </div>
+    <div class="pair">
+      <figure class="a"><img src="img/real-bar.jpg" alt="The real Marlow's: the bar, the neon and the regulars"></figure>
+      <figure class="b"><img src="img/pool-group.jpg" alt="Friends laughing around the pool table while one lines up a shot"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.menu{background:var(--wood2);padding:clamp(64px,9vw,130px) 0}
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{font:700 16px var(--c);text-transform:uppercase;letter-spacing:.05em;color:var(--paper);background:none;border:1.5px solid rgba(240,230,210,.35);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--mus);border-color:var(--mus);color:var(--wood)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.mphoto{aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+.mphoto img{transition:opacity .35s}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:grid;gap:4px;padding:20px 0;border-bottom:1px dashed rgba(240,230,210,.22)}
+.items h3{font-size:clamp(22px,2.2vw,30px)}
+.items p{opacity:.8;font-size:16px;max-width:520px}
+.mnote{margin-top:22px;font-size:15px;opacity:.75}
+@media (max-width:820px){.mgrid{grid-template-columns:1fr}.mphoto{aspect-ratio:3/2}}
+</style>
+<section class="menu" id="menu" aria-labelledby="mt">
+  <div class="wrap">
+    <div class="mhead">
+      <h2 id="mt">fuel for the game.</h2>
+      <div class="tabs" role="tablist" aria-label="Menu sections" id="tabs"></div>
+    </div>
+    <div class="mgrid">
+      <div class="mphoto"><img id="mimg" src="img/v-burger.jpg" alt=""></div>
+      <div>
+        <ul class="items" id="items" role="tabpanel"></ul>
+        <p class="mnote">Ask about today's specials, or call ahead for carry out at (734) 362-0988.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.photos{background:var(--paper);color:var(--ink);padding:clamp(64px,9vw,130px) 0 clamp(40px,6vw,80px);overflow:hidden}
+.phead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.phead p{max-width:300px;font-size:15px}
+.board{position:relative;height:clamp(560px,58vw,680px)}
+.strip{position:absolute;width:clamp(130px,15vw,190px);background:#fbf8f1;padding:10px 10px 34px;box-shadow:0 18px 30px rgba(33,20,14,.3);cursor:grab;touch-action:none;user-select:none;transition:box-shadow .2s}
+.strip.drag{cursor:grabbing;box-shadow:0 30px 50px rgba(33,20,14,.4);z-index:20}
+.strip figure{margin:0 0 8px;aspect-ratio:4/5;overflow:hidden;filter:sepia(.18) contrast(1.05)}
+.strip figure:last-of-type{margin-bottom:0}
+.strip img{pointer-events:none;-webkit-user-drag:none}
+.strip span{position:absolute;left:0;right:0;bottom:7px;text-align:center;font:700 15px var(--c);text-transform:uppercase;letter-spacing:.08em;color:var(--cherry)}
+@media (max-width:700px){.board{height:auto;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px}.strip{position:relative;flex:none;left:auto!important;top:auto!important;transform:none!important;scroll-snap-align:center;cursor:default;width:58vw}}
+</style>
+<section class="photos" id="photos" aria-labelledby="pt">
+  <div class="wrap">
+    <div class="phead">
+      <h2 id="pt">instant replay.</h2>
+      <p>Highlights from the photobooth wall. Grab a strip and move it around.</p>
+    </div>
+    <div class="board" id="board"></div>
+  </div>
+</section>
+
+<style>
+.game{position:relative;min-height:90svh;display:grid;align-items:center;overflow:hidden}
+.game>img{position:absolute;inset:0}
+.game::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(27,14,9,.94),rgba(27,14,9,.7) 45%,rgba(27,14,9,.1))}
+.gcopy{position:relative;z-index:2;padding:clamp(64px,9vw,120px) max(3vw,16px);max-width:640px;display:grid;gap:26px}
+.feats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px}
+.feats b{display:block;font:400 clamp(24px,2.6vw,32px)/1 var(--h);text-transform:uppercase;color:var(--mus);margin-bottom:6px}
+.feats span{font-size:15px;opacity:.85}
+</style>
+<section class="game" aria-labelledby="gt">
+  <img src="img/v-bar.jpg" alt="Regulars at the bar watching the game on the TVs">
+  <div class="gcopy">
+    <h2 id="gt">every game. every night.</h2>
+    <p>Lions, Wings, Tigers, Pistons. If it's on TV, it's on at Marlow's, and the crowd is louder than the broadcast.</p>
+    <ul class="feats">
+      <li><b>big screens</b><span>All around the room. No bad seats in the house.</span></li>
+      <li><b>pool tables</b><span>Winner stays, loser racks.</span></li>
+      <li><b>happy hour</b><span>Pregame pricing on brews and bites.</span></li>
+      <li><b>2 am fridays</b><span>Late last call to close out the week.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.quotes{background:var(--wood);padding:clamp(60px,8vw,110px) 0}
+.qrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.q{margin:0;display:grid;gap:14px}
+.q blockquote{margin:0;font:italic 600 clamp(26px,2.6vw,36px)/1.1 var(--c)}
+.q figcaption{font:700 15px var(--c);text-transform:uppercase;letter-spacing:.08em;color:var(--mus)}
+@media (max-width:820px){.qrow{grid-template-columns:1fr}}
+</style>
+<section class="quotes" aria-labelledby="qt">
+  <div class="wrap">
+    <h2 id="qt" class="sr">What people say</h2>
+    <div class="qrow">
+      <figure class="q"><blockquote>"The absolute best NY Strip steak dinner on the planet."</blockquote><figcaption>Yelp reviewer</figcaption></figure>
+      <figure class="q"><blockquote>"The best bar burgers. Always consistently good."</blockquote><figcaption>Yelp reviewer</figcaption></figure>
+      <figure class="q"><blockquote>"That bar is my second home."</blockquote><figcaption>Facebook reviewer</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.party{background:var(--cherry);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:600px}
+.party .ph{overflow:hidden}
+.pcopy{padding:clamp(48px,7vw,100px) clamp(22px,5vw,72px);display:grid;gap:22px;align-content:center}
+.pcopy ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-weight:500}
+.pcopy li::before{content:"✦";color:var(--mus);margin-right:10px}
+.pcopy .tl{justify-self:start;font-size:19px;border-color:var(--paper)}
+@media (max-width:820px){.party{grid-template-columns:1fr}.party .ph{aspect-ratio:3/2}}
+</style>
+<section class="party" id="parties" aria-labelledby="prt">
+  <div class="ph"><img src="img/pool-group.jpg" alt="A group of friends around the pool table with beers"></div>
+  <div class="pcopy">
+    <h2 id="prt">bring the whole team.</h2>
+    <p>Birthdays, league nights, office outings and fundraisers. Marlow's hosts private events, and we'll help you draw up the game plan.</p>
+    <ul><li>Private events</li><li>Fundraisers</li><li>Leagues &amp; game-day groups</li></ul>
+    <a class="tl" href="tel:+17343620988">call to book: (734) 362-0988</a>
+  </div>
+</section>
+
+<style>
+.visit{background:var(--paper);color:var(--ink);padding:clamp(64px,9vw,130px) 0 0}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:40px}
+.hours{margin:0}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(33,20,14,.18)}
+.hours dt{font-weight:600}
+.hours dd{margin:0;font:700 22px var(--c);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.hours small{display:block;margin-top:14px;font-size:14px;opacity:.7}
+.vside{display:grid;gap:18px;align-content:start}
+.addr{font:400 clamp(26px,2.8vw,36px)/1.1 var(--h);text-transform:uppercase}
+.vlinks{display:flex;gap:24px;flex-wrap:wrap}
+.vlinks .tl{border-color:var(--cherry)}
+.patio{margin-top:clamp(50px,7vw,90px);height:clamp(280px,36vw,480px);overflow:hidden}
+.foot{background:var(--wood);color:var(--paper);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:30px max(3vw,16px) 40px;font-size:14px}
+.foot span:last-child{opacity:.7}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr}}
+@media (max-width:520px){.hours div{flex-direction:column;gap:2px}}
+</style>
+<section class="visit" id="visit" aria-labelledby="vt">
+  <div class="wrap">
+    <h2 id="vt">your seat's saved.</h2>
+    <div class="vgrid">
+      <dl class="hours">
+        <div><dt>Monday to Thursday</dt><dd>11 AM to 12 AM</dd></div>
+        <div><dt>Friday</dt><dd>11 AM to 2 AM</dd></div>
+        <div><dt>Saturday &amp; Sunday</dt><dd>call for hours</dd></div>
+        <small>Hours can change for big games and holidays. Give us a ring to confirm.</small>
+      </dl>
+      <div class="vside">
+        <p class="addr">23307 Telegraph Rd<br>Flat Rock, MI 48134</p>
+        <p>Just down Telegraph from Woodhaven. Easy parking out front, patio out back, game on inside.</p>
+        <p class="addr">(734) 362-0988</p>
+        <div class="vlinks">
+          <a class="tl" href="https://www.google.com/maps/search/?api=1&query=Marlow%27s+Chill+%26+Grill+Sports+23307+Telegraph+Rd+Flat+Rock+MI+48134">get directions</a>
+          <a class="tl" href="https://www.facebook.com/profile.php?id=100070768135556">specials on facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="patio"><img src="img/diners.jpg" alt="Friends talking over dinner at Marlow's" loading="lazy"></div>
+  <footer class="foot"><span>Marlow's Chill &amp; Grill Sports Bar</span><span>Play hard, drink responsibly. 21+ at the bar.</span></footer>
+</section>
+</main>
+
+<script>
+{
+// menu tabs
+const MENU = {
+  "food": { img: "img/v-burger.jpg", alt: "A burger, fries and a pint in a Marlow's glass", items: [
+    ["the bar burger", "Our MVP. Consistent, juicy, and just as good as carry out."],
+    ["sandwiches & sides", "Your starting lineup for lunch or a late night."],
+    ["bbq", "Smoky, saucy plates built for game day and big appetites."]]},
+  "steak night": { img: "img/diners.jpg", alt: "Friends sharing dinner at a table near the pool table", items: [
+    ["ny strip dinner", "The heavy hitter. A full steak dinner at bar prices, and some folks call it the best strip around."],
+    ["the fixings", "Ask your server what's on the bench with it tonight."]]},
+  "drinks": { img: "img/v-bar.jpg", alt: "Regulars at the bar under the red glow and the TVs", items: [
+    ["cold draft", "Ice cold and poured right, every time."],
+    ["full bar", "Your usual, called and made the way you like it."],
+    ["happy hour", "Pregame pricing on brews and bites, so you can kick back without spending a fortune."]]}
+};
+const tabs = document.getElementById("tabs"), items = document.getElementById("items"), mimg = document.getElementById("mimg");
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+tabs.innerHTML = Object.keys(MENU).map((k, i) => `<button role="tab" id="tab-${i}" aria-selected="${i === 0}">${esc(k)}</button>`).join("");
+const show = k => {
+  const m = MENU[k];
+  items.innerHTML = m.items.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("");
+  mimg.style.opacity = 0;
+  setTimeout(() => { mimg.src = m.img; mimg.alt = m.alt; mimg.style.opacity = 1; }, 200);
+  [...tabs.children].forEach(b => b.setAttribute("aria-selected", b.textContent === k));
+};
+tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(b.textContent); });
+tabs.addEventListener("keydown", e => {
+  if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+  const bs = [...tabs.children], i = bs.indexOf(document.activeElement);
+  const n = bs[(i + (e.key === "ArrowRight" ? 1 : bs.length - 1)) % bs.length]; n.focus(); show(n.textContent);
+});
+show("food");
+
+// photobooth strips, draggable
+const STRIPS = [
+  { x: 3, y: 6, r: -6, cap: "break shot", shots: [["v-break", "Breaking the rack"], ["pool-group", "Friends at the pool table"], ["v-balls", "Balls scattering on the felt"]] },
+  { x: 27, y: 16, r: 4, cap: "home crowd", shots: [["real-bar", "The bar under red neon"], ["v-bar", "Regulars at the bar"], ["v-tvs", "A pint at the bar with the game on"]] },
+  { x: 51, y: 3, r: -3, cap: "halftime", shots: [["v-burger", "Burger, fries and a Marlow's pint"], ["diners", "Friends at dinner"], ["v-reach", "Reaching for a fry"]] },
+  { x: 75, y: 13, r: 6, cap: "overtime", shots: [["v-tvs", "The game on the big screens"], ["pool-group", "Laughing over a shot"], ["real-bar", "Inside Marlow's"]] }
+];
+const board = document.getElementById("board");
+board.innerHTML = STRIPS.map((s, i) => `<div class="strip" data-i="${i}" style="left:${s.x}%;top:${s.y}%;transform:rotate(${s.r}deg)">${
+  s.shots.map(([f, a]) => `<figure><img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy"></figure>`).join("")}<span>${esc(s.cap)}</span></div>`).join("");
+let z = 10;
+board.addEventListener("pointerdown", e => {
+  const el = e.target.closest(".strip");
+  if (!el || matchMedia("(max-width:700px)").matches) return;
+  e.preventDefault();
+  el.setPointerCapture(e.pointerId); el.classList.add("drag"); el.style.zIndex = ++z;
+  const br = board.getBoundingClientRect(), sx = e.clientX - el.offsetLeft, sy = e.clientY - el.offsetTop;
+  const move = ev => {
+    const x = Math.max(-20, Math.min(br.width - el.offsetWidth + 20, ev.clientX - sx));
+    const y = Math.max(-20, Math.min(br.height - el.offsetHeight + 20, ev.clientY - sy));
+    el.style.left = x + "px"; el.style.top = y + "px";
+  };
+  const up = () => { el.classList.remove("drag"); el.removeEventListener("pointermove", move); el.removeEventListener("pointerup", up); };
+  el.addEventListener("pointermove", move); el.addEventListener("pointerup", up);
+});
+
+// hero video: fade in once it can play, skip it for reduced motion
+const hv = document.getElementById("hv");
+if (hv && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  hv.addEventListener("canplay", () => { hv.classList.add("on"); hv.play().catch(() => {}); }, { once: true });
+  hv.load();
+}
+
+// nav background + gentle hero zoom
+const nav = document.getElementById("nav"), hero = document.getElementById("hero");
+let raf = 0;
+const tick = () => {
+  raf = 0;
+  nav.classList.toggle("solid", scrollY > 60);
+  const p = Math.min(1, Math.max(0, scrollY / innerHeight));
+  hero.style.setProperty("--hp", p.toFixed(3));
+};
+addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+tick();
+}
+</script>
+</body>
+</html>
